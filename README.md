@@ -115,11 +115,3 @@ streamlit run app/streamlit_app.py
 *   **Quantitative**: Improved Multi-class Accuracy through GAN-based augmentation compared to baseline rotation/flipping.
 *   **Generative Quality**: Low FID scores across all four classes, with curriculum learning producing significantly sharper tumour boundaries.
 *   **Reliability**: Grad-CAM heatmaps consistently highlight the same region of interest (ROI) identified by radiologists.
-
----
-
-## 📜 License
-This project is released under the **MIT License**.
-
-> [!NOTE]
-> This system is designed for research and educational purposes. Always clinical decisions should be made by certified medical professionals.
